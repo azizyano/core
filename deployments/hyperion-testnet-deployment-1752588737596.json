@@ -1,0 +1,55 @@
+{
+  "network": {
+    "name": "hyperion-testnet",
+    "chainId": "133717"
+  },
+  "deployer": "0x7d5E9Fc2D79ed404fbfDe64f93b199cFCC1bB3c1",
+  "timestamp": "2025-07-15T14:12:17.596Z",
+  "contracts": {
+    "vaultFactory": "0xF46503181f9291A0235f85ec6a9a62B1375e37AB",
+    "fixedRatioStrategy": "0xdb454B9bD8EECf7c9bc02C143123a6fa3f2D0d9B",
+    "dynamicStrategy": "0x24b950e2fcE465E3Ffe56b88c264A6C973fa6597",
+    "swapAdapter": "0x3846E67A461Cd80356d720533A026a9cA3619b0c",
+    "pairQuoter": "0xaa39e71aeb5b6dCb9221dEe9032eAB51D91781D6",
+    "feeDistributor": "0xA22b2eb9B8b4BEf098011aC6Ba97f503beA04708",
+    "priceGuard": "0x6e0dD7C29B814A67414E84b4774268b192590d17"
+  },
+  "configuration": {
+    "network": {
+      "name": "hyperion-testnet",
+      "dexRouter": "0xa1cF48c109f8B5eEe38B406591FE27f11f685a1f",
+      "isTestnet": true,
+      "knownTokens": {
+        "USDC": "0x2bb0cdded5f1fabc26660b7bddaee1faba786f19",
+        "WMETIS": "0x94765a5ad79ae18c6913449bf008a0b5f247d301"
+      }
+    },
+    "dexRouter": "0xa1cF48c109f8B5eEe38B406591FE27f11f685a1f",
+    "fees": {
+      "deposit": 25,
+      "withdraw": 25,
+      "harvest": 100,
+      "performance": 1000
+    },
+    "strategies": {
+      "fixedRatio": {
+        "targetRatio": 5000,
+        "threshold": 100,
+        "slippage": 50
+      },
+      "dynamic": {
+        "baseRatio": 5000,
+        "volatilityThreshold": 200,
+        "trendAdjustment": 500,
+        "rebalanceThreshold": 150,
+        "slippage": 50,
+        "lookback": 3600
+      }
+    },
+    "priceGuard": {
+      "maxDeviation": 500,
+      "cooldown": 3600,
+      "snapshotInterval": 300
+    }
+  }
+}

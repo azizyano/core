@@ -1,0 +1,30 @@
+{
+  "network": "hyperion-testnet",
+  "timestamp": "2025-07-02T11:50:23.494Z",
+  "deployer": "0x7d5E9Fc2D79ed404fbfDe64f93b199cFCC1bB3c1",
+  "contracts": {
+    "vault": "0xB8D9678D920E1b07b1c4Ad906cDCE3ea36814198",
+    "strategy": "0x3de7Bc0ff4A30C720c3B0Ea6b515671951687087",
+    "swapAdapter": "0x41fe2183578b7c971b10Bb6E39F4a5c73b79918C",
+    "pairQuoter": "0xf3c7eAD2c594d5c797746757a7B2E0052d5b8529",
+    "feeDistributor": "0x308Ea0FEc525F5629fc75129E8660B81334Ed509",
+    "priceGuard": "0x563f015BbA9A7546529290E4E09e5446D758cA7E"
+  },
+  "pair": {
+    "address": "0x0133d97c4917d589423e1b593c950b4ccea9f94c",
+    "token0": "USDC",
+    "token1": "WMETIS"
+  },
+  "tokens": {
+    "USDC": {
+      "address": "0x2bb0cdded5f1fabc26660b7bddaee1faba786f19",
+      "decimals": 18,
+      "symbol": "USDC"
+    },
+    "WMETIS": {
+      "address": "0x94765a5ad79ae18c6913449bf008a0b5f247d301",
+      "decimals": 18,
+      "symbol": "WMETIS"
+    }
+  }
+}

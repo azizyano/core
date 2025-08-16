@@ -1,0 +1,28 @@
+{
+  "timestamp": "2025-07-12T05:40:55.858Z",
+  "network": "hyperion-testnet",
+  "deployment": {
+    "vaultFactory": "0x1A9166d15F3463c0f3aB202d024a17780D7A05B2",
+    "fixedRatioStrategy": "0xd9A91398E4Ab2559332a483bD3C57F075e99F891",
+    "dynamicStrategy": "0x689599FEd9Ac273F1BF549577ED0FB6d29542D3B",
+    "swapAdapter": "0x5D74Cae5205e45c5E478254e0BEE7d0b0eBB1fA9",
+    "pairQuoter": "0x5eba9283E469207B3233d353E60d16F42A907004",
+    "feeDistributor": "0xc9D9085abe2fC634Dc14CA3A7f1350bEf10557aA",
+    "priceGuard": "0x21ba64136b15631Ac17774c5575382412F909702"
+  },
+  "testResults": {
+    "contractStates": true,
+    "accessControls": true,
+    "strategyConfiguration": false,
+    "feeConfiguration": false,
+    "priceGuardConfiguration": false,
+    "vaultCreation": true,
+    "systemIntegration": true
+  },
+  "summary": {
+    "total": 7,
+    "passed": 4,
+    "failed": 3,
+    "success": false
+  }
+}
